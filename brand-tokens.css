@@ -1,0 +1,12 @@
+
+:root {
+  --brand-bg: #FFFFFF;
+  --brand-surface: #F8F8FA;
+  --brand-border: rgba(9, 9, 11, 0.1);
+  --brand-text: #09090B;
+  --brand-muted: rgba(9, 9, 11, 0.56);
+  --brand-accent: #18181B;
+  --brand-accent-ink: #FFFFFF;
+  --brand-font-display: 'Instrument Serif', Georgia, serif;
+  --brand-font-body: 'Plus Jakarta Sans', -apple-system, sans-serif;
+}

@@ -1,0 +1,109 @@
+{
+  "version": 3,
+  "brandName": "Untitled Brand",
+  "logo": {
+    "type": "svg",
+    "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\" fill=\"none\">\n    <rect x=\"8\" y=\"8\" width=\"64\" height=\"64\" rx=\"14\" stroke=\"currentColor\" stroke-width=\"4\"/>\n    <path d=\"M24 54L40 24L56 54\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n    <circle cx=\"40\" cy=\"45\" r=\"4\" fill=\"currentColor\"/>\n  </svg>",
+    "height": 72,
+    "showTitle": true,
+    "filename": "brand-logo.svg"
+  },
+  "theme": {
+    "mode": "light",
+    "bg": "#FFFFFF",
+    "surface": "#F8F8FA",
+    "text": "#09090B",
+    "accent": "#18181B",
+    "fontDisplay": "Instrument Serif",
+    "fontBody": "Plus Jakarta Sans",
+    "fontUi": "Inter",
+    "googleFonts": [
+      "Instrument Serif",
+      "Plus Jakarta Sans",
+      "Inter"
+    ],
+    "localFonts": []
+  },
+  "brandKit": {
+    "enabled": true,
+    "label": "Brand Kit",
+    "color": "#2563EB",
+    "targetType": "url",
+    "targetValue": "https://drive.google.com/",
+    "fileName": "",
+    "fileData": ""
+  },
+  "pages": [
+    {
+      "id": "p_welcome",
+      "parentId": null,
+      "isWelcome": true,
+      "title": "Welcome",
+      "subtitle": "",
+      "welcome": {
+        "headline": "Brand Guideline",
+        "volume": "Vol. 01",
+        "agency": "by Company Agency",
+        "ctaLabel": "Explore Guidelines",
+        "bgType": "none",
+        "bgSrc": "",
+        "bgHtml": "",
+        "bgFilename": "",
+        "overlayOpacity": 0.35,
+        "textTone": "auto",
+        "posX": 6,
+        "posY": 42,
+        "align": "left",
+        "showCta": true,
+        "ctaColor": "#09090B",
+        "agencyLogoPos": "bottom-right",
+        "bgPosX": 50,
+        "bgPosY": 50,
+        "bgZoom": 1,
+        "bgBrightness": 100,
+        "bgContrast": 100,
+        "bgBlur": 0,
+        "bgFit": "cover",
+        "bgOpacity": 1,
+        "bgGradient": "bottom"
+      },
+      "blocks": []
+    },
+    {
+      "id": "p_ppe4gft",
+      "parentId": null,
+      "title": "01 Overview",
+      "subtitle": "Start building your brand guidelines here.",
+      "blocks": [
+        {
+          "id": "blk_z5p1v19",
+          "type": "richtext",
+          "variant": "lead",
+          "align": "left",
+          "letterSpacing": 0,
+          "lineHeight": 1.65,
+          "html": "Highlight any text to change font size, bold, italic, or alignment—or click + to insert columns, swatches, logos, and patterns."
+        }
+      ]
+    }
+  ],
+  "projectId": "proj_dsrlery",
+  "updatedAt": 1797871307211,
+  "exportSettings": {
+    "includeWelcome": true,
+    "disableEditMode": false,
+    "sidebarDefaultState": "open",
+    "enableAssetsLibrary": true
+  },
+  "assetMeta": {
+    "folders": [
+      "Logos",
+      "Photography",
+      "Graphics",
+      "Media"
+    ],
+    "folderMap": {},
+    "uploads": [],
+    "ignoredMissing": []
+  }
+}
